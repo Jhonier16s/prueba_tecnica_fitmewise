@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏋️‍♂️ Prueba Técnica Fitmewise
 
-## Getting Started
+¡Bienvenido! Este proyecto es una prueba técnica desarrollada con Next.js 16, TypeScript y un enfoque modular de componentes para la gestión de planes, usuarios, incidencias y órdenes de trabajo en un entorno fitness.
 
-First, run the development server:
+## 🚀 Stack Tecnológico
+
+- **Framework:** Next.js 16 (App Router)
+- **Lenguaje:** TypeScript (strict)
+- **Estilos:** CSS Modules
+- **Linting:** ESLint (configuración Next.js)
+- **UI:** Componentes reutilizables y desacoplados
+
+## 📦 Scripts disponibles
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev      # Arranca el servidor de desarrollo
+npm run build    # Compila la app para producción
+npm run start    # Inicia la app en modo producción
+npm run lint     # Ejecuta el linter
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🗂️ Estructura de Carpetas
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `src/components/ui/` — Componentes UI reutilizables (inputs, selects, toggles, etc.)
+- `src/components/views/` — Vistas principales: NewPlanView, ProfileView, RoomDetailView, IncidentInfoView, WorkOrderView
+- `public/assets/` — Recursos estáticos
+- `src/types/` — Tipos TypeScript centralizados
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ✨ Features principales
 
-## Learn More
+- **Gestión de planes:** Creación y edición de planes con condiciones, precios y beneficios.
+- **Gestión de usuarios:** Visualización y edición de perfiles.
+- **Incidencias y órdenes de trabajo:** Registro, seguimiento y detalle de incidencias y tareas de mantenimiento.
+- **Componentes desacoplados:** Fácil de extender y mantener.
+- **Tipado estricto:** Menos bugs, más robustez.
 
-To learn more about Next.js, take a look at the following resources:
+## 🖥️ Vistas incluidas
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **NewPlanView:** Alta de nuevos planes y condiciones.
+- **ProfileView:** Visualización y edición de perfil de usuario.
+- **RoomDetailView:** Detalle de sala y equipamiento.
+- **IncidentInfoView:** Seguimiento de incidencias.
+- **WorkOrderView:** Gestión de órdenes de trabajo.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📝 Planificación y tiempos
 
-## Deploy on Vercel
+Consulta el archivo [`PLANNING.md`](PLANNING.md) para ver la estimación y el tiempo real invertido en cada módulo.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 Licencia
+
+Este proyecto es solo para fines de evaluación técnica.

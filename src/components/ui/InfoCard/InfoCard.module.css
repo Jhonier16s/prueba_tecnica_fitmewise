@@ -1,0 +1,52 @@
+.infoCard {
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 0 0;
+  width: 100%;
+  margin: 24px 0 0 0;
+  box-shadow: none;
+  overflow: hidden;
+}
+.infoCardRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  height: 48px;
+  background: #f7f7f7;
+  border-bottom: 1px solid #fff;
+}
+.infoCardRow:last-child {
+  border-bottom: none;
+}
+.infoCardLabel {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #111;
+}
+.infoCardValue {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #888;
+}
+.badgeerror {
+  background: #ffd6d6;
+  color: #d32f2f;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 12px;
+  padding: 4px 16px;
+  display: inline-block;
+}
+.badgewarning {
+  background: #ffe3d1;
+  color: #e67c00;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 12px;
+  padding: 4px 16px;
+  display: inline-block;
+}

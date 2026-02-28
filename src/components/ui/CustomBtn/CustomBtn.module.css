@@ -1,0 +1,40 @@
+.btn {
+  width: 110px;
+  min-width: 80px;
+  height: 43px;
+  padding: 12px 8px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(140, 71, 135, 0.08);
+  transition: filter 0.2s, box-shadow 0.2s;
+  border: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primary {
+  background: linear-gradient(20deg, #FF56B0 0%, #8C4787 93%);
+  color: #fff;
+  border: 1px solid #8C4787;
+}
+
+.secondary {
+  background: #fff;
+  color: #8C4787;
+  border: 1px solid #8C4787;
+}
+
+.btn:active {
+  filter: brightness(0.97);
+  box-shadow: 0 1px 4px rgba(140, 71, 135, 0.10);
+}
+
+.gray {
+  background: #f0f0f0;
+  color: #666;
+  border: 2px solid #ccc;
+}

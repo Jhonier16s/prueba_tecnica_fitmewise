@@ -1,0 +1,69 @@
+/* ===== ToggleField ===== */
+
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 24px;
+}
+
+/* --- Label (izquierda) --- */
+.label {
+  font-size: var(--font-size-subtitle);
+  line-height: var(--line-height-subtitle);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.labelLight {
+  font-weight: 400;
+  color: var(--color-title-accordion);
+}
+
+/* --- Toggle group (derecha): texto + switch --- */
+.toggleGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 24px;
+}
+
+.statusText {
+  font-size: var(--font-size-subtitle);
+  line-height: var(--line-height-subtitle);
+  color: var(--color-switch);
+}
+
+/* --- Toggle switch --- */
+.track {
+  position: relative;
+  width: 40px;
+  height: 24px;
+  border-radius: 12px;
+  border: none;
+  background: #d1d5db;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s ease;
+}
+
+.trackOn {
+  background: var(--color-switch);
+}
+
+.thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.trackOn .thumb {
+  transform: translateX(16px);
+}

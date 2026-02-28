@@ -1,0 +1,15 @@
+.btnActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;  
+  width: 100%;
+  background-color: var(--color-bg-micro);
+  padding: 12px 20px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  height: 72;
+  align-items: center;
+}
+
+
+

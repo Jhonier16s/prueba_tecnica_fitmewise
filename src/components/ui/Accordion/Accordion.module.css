@@ -1,0 +1,53 @@
+/* ===== Accordion ===== */
+
+.root {
+  background: var(--color-bg-micro);  
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 10;
+}
+
+/* --- Header (clickeable) --- */
+.header {
+  display: flex;  
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px 24px 16px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+  min-height: 55px;
+  background: var(--color-bg-micro);
+}
+
+.header:focus-visible {
+  outline: 2px solid var(--color-text-primary);
+  outline-offset: -2px;
+}
+
+.title {
+  font-size: var(--font-size-subtitle);
+  font-weight: 600;
+  color: var(--color-title-accordion);
+  line-height: var(--line-height-subtitle);
+}
+
+/* --- Chevron --- */
+.chevron {
+  color: var(--color-text-secondary);
+  transition: transform 0.2s ease;
+  transform: rotate(180deg);
+  flex-shrink: 0;
+}
+
+.chevronOpen {
+  transform: rotate(0deg);
+}
+
+/* --- Content --- */
+.content {
+  padding: 0 24px 24px;
+  background: var(--color-bg-micro);
+}

@@ -1,0 +1,174 @@
+.root {
+  background: var(--color-view-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 30px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 24px 24px 16px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-view-title);
+}
+
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--color-text-primary);
+  padding: 0;
+}
+
+/* Espaciado vertical entre campos dentro de un Accordion */
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Fila de 2 columnas (ej: Ciclo + Periodicidad) */
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.row > * {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Sub-header para secciones internas (ej: "Beneficios incluidos") */
+.subHeader {
+  font-size: var(--font-size-subtitle);
+  line-height: var(--line-height-subtitle);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* --- Schedule grid (horarios por día) --- */
+.scheduleGrid {
+  display: grid;
+  grid-template-columns: 80px 130px 130px;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+.scheduleHeader {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.scheduleRow {
+  display: contents;
+}
+
+.dayBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 50px;
+  background: var(--color-switch);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* --- Events table (accesos a eventos) --- */
+.eventsScroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+.eventsScroll::-webkit-scrollbar {
+  height: 4px;
+}
+
+.eventsScroll::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 2px;
+}
+
+.eventsTable {
+  min-width: 600px;
+  border-collapse: collapse;
+  font-size: 12px;
+  width: 100%;
+}
+
+.eventsTable th {
+  text-align: left;
+  font-weight: 500;
+  padding: 8px 10px;
+  color: var(--color-text-primary);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.eventsTable td {
+  padding: 8px 10px;
+  color: var(--color-text-primary);
+  vertical-align: middle;
+  border-top: 1px solid var(--color-border);
+}
+
+.eventsTable th:nth-child(1),
+.eventsTable td:nth-child(1) { width: 60px; }
+
+.eventsTable th:nth-child(2),
+.eventsTable td:nth-child(2) { width: 100px; }
+
+.eventsTable th:nth-child(3),
+.eventsTable td:nth-child(3) { width: 24px; text-align: center; }
+
+.eventsTable th:nth-child(4),
+.eventsTable td:nth-child(4) { width: 150px; }
+
+.eventsTable th:nth-child(5),
+.eventsTable td:nth-child(5) { width: 120px; }
+
+.eventsTable th:nth-child(6),
+.eventsTable td:nth-child(6) { width: 120px; }
+
+.periodSelect {
+  appearance: none;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font-size: 11px;
+  padding: 4px 22px 4px 6px;
+  font-family: inherit;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  outline: none;
+
+  background-image: url("data:image/svg+xml,%3Csvg width='8' height='5' viewBox='0 0 8 5' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L4 4L7 1' stroke='%236b7280' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 6px center;
+}
